@@ -1,0 +1,66 @@
+
+# 1. Find the longest word in a sentence
+
+s = input("Enter a sentence:")
+words = s.split()
+longest = ""
+
+for i in words:
+    if len(i) > len(longest):
+        longest = i
+
+print("Longest word:", longest)
+
+
+# 2. Find the sum of squares of list elements
+
+numbers = [2, 3, 4, 5]
+total = 0
+
+for i in numbers:
+    total = total + i * i
+
+print("Sum of squares:", total)
+
+
+# 3. Rotate a list to the right by one position
+
+numbers = [10, 20, 30, 40, 50]
+
+last = numbers[-1]
+
+for i in range(len(numbers) - 1, 0, -1):
+    numbers[i] = numbers[i - 1]
+
+numbers[0] = last
+
+print("Rotated list:", numbers)
+
+
+# 4. Check whether two strings are rotations of each other
+
+s1 = input("Enter first string:")
+s2 = input("Enter second string:")
+
+if len(s1) == len(s2) and s2 in s1 + s1:
+    print("Rotation")
+else:
+    print("Not Rotation")
+
+
+# 5. Find the most frequent element in a list
+
+numbers = [10, 20, 10, 30, 20, 10, 40]
+
+maximum = 0
+element = None
+
+for i in numbers:
+    count = numbers.count(i)
+
+    if count > maximum:
+        maximum = count
+        element = i
+
+print("Most frequent element:", element)
+print("Frequency:", maximum)
